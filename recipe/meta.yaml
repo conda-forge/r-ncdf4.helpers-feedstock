@@ -3,7 +3,7 @@
 
 package:
   name: r-ncdf4.helpers
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 937335b24873772e8d67348e80b0c6567fbbfb5ecd3eff4885539a7d696a41da
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
